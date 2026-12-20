@@ -1,6 +1,6 @@
 cask "hocus" do
-  version "1.0.1"
-  sha256 "c34c678f9f78a7ac792ddd5a727466eab85018fc49f91e449f4a05420110dfb2"
+  version "1.0.2"
+  sha256 "aa9fbf6d9fa57794fa8677e9e0fb39812b5933775e61e876e8c9eb1519e69081"
 
   url "https://updates.gethocus.com/releases/#{version}/Hocus-#{version}-macos-aarch64.zip"
   name "Hocus"
